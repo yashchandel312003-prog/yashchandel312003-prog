@@ -1,16 +1,20 @@
-## Hi there 👋
+## Hi, I'm Yash 👋
 
-<!--
-**yashchandel312003-prog/yashchandel312003-prog** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Final-year **BSc Computer Science** student at the **University of Essex**, graduating in 2026 and actively looking for graduate roles in **software development, AI/ML, and IoT**.
 
-Here are some ideas to get you started:
+I enjoy building things that bring together hardware, data, and clean software design — and I care about writing code that's readable, modular, and built to scale.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🔭 What I'm working on
+- **IoT Weather Monitoring System** — my final-year capstone: a Python + ESP32 system that collects live environmental data (temperature, humidity, air quality, rain) into a modular, cloud-ready architecture.
+
+### 🛠️ Tech & tools
+- **Languages:** Python, Java, JavaScript, SQL
+- **Areas:** AI/ML, Computer Vision, IoT & Embedded Systems, Software Engineering
+- **Hardware:** ESP32, sensors (BMP280, DHT11, MQ135)
+- **Practices:** Git, Agile, clean architecture, technical documentation
+
+### 📫 Get in touch
+- LinkedIn: [yash-chandel26](https://www.linkedin.com/in/yash-chandel26/)
+
+---
+*Open to graduate software / AI / IoT roles — feel free to reach out!*
